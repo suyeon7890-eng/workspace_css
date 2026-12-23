@@ -6,52 +6,30 @@
   <title>Document</title>
 
   <!--
-
-      클래스선택자    .클래스명
-      - 클래스 선택자 .클래스명 은 
-        HTML 태그에 class="클래스명" 이 붙여진, 
-        특정 그룹에 속하는 태그들만 선택 하는 선택자
-
-      문법
-           .클래스명{
-              속성명:값;
-            }
-      설명
-            .   <-  class속성에대한 ~~
-            .클래스명  <- class속성에 대한 클래스명이 완전히 일치하는 특정 그룹의 태그들을 선택해옴
-
+    class 선택자   .클래스명
+      - class 선택자 문법은
+        HTML 태그에 class="클래스명"이 작성된 요소들만 선택해 오는 문법이다.
+      - 작성 문법
+        .클래스명 {
+          속성명 : 속성값;
+        }
+      - 해석
+        .         <- class 속성
+        .클래스명 <- class 속성에 설정된 클래스명이 입력된 요소들만 선택
   -->
   <style>
-      p {         
-         font-style:italic;
-      }
+    p {
+      font-style: italic;
+    }
 
-      /* 
-        클래스 선택자 .accent
-        - HTML 태그에 class="accent" 라고 붙어 있는 요소 전부를 선택
-        - h1, span 태그가 class="accent" 이므로 둘 다 선택됨
-      */
-      .accent { 
-          border: 1px solid black; /* 영역의 바깥 테두리 선 굵기 1px ,         
-                                         solid 가는 실선,
-                                         black 선색상을 검정           
-                                     */
-          padding: 10px;
-      }
-
-
-      /* 
-        클래스 선택자 .bg
-        - class="bg" 를 가진 태그에 적용
-        - 배경색을 aqua(밝은 하늘색)으로 지정
-      */
-      .bg {
-        background-color: aqua;
-      }
-
-
+    /*
+      .       class
+      .accent class="accent" 입력되어 있는 요소들(h1, span)을 다중 선택해 옵니다.
+    */
+    .accent {
+      border: 1px solid black; /* 영역의 바깥 테두리 선 굵기, 가는 실선, 선 색상 */
+    }
   </style>
-
 
 </head>
 <body>
