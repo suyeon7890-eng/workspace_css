@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <!-- 
+    문서의 글자 인코딩을 UTF-8로 설정 (한글·영문 모두 정상 표시)
+  -->
+  <title>CSS float 속성</title>
+  <!-- 
+    웹브라우저 탭에 표시될 문서 제목
+  -->
+  <style>
+    /* CSS로 화면을 꾸미는 영역 */
+
+    img {
+      float: right;  
+      /* 
+        float: 요소를 '띄워서' 옆에 다른 내용이 흐르도록 하는 속성.
+        right → 이미지를 화면 오른쪽에 붙여서 글씨가 왼쪽으로 흐르도록 함
+        (주석에 '왼쪽에 떠 있게'라고 되어 있지만 실제 코드는 오른쪽입니다)
+      */
+
+      margin-right: 40px;
+      /* 
+        오른쪽 여백을 40px 띄움.
+        이미지가 브라우저 오른쪽 끝에 딱 붙지 않고 조금 떨어지게 만듦
+      */
+    }
+  </style>
+</head>
+<body>
+  <!-- 실제 화면에 보이는 부분 -->
+
+  <img src="images/tree.png">
+  <!-- 
+    images 폴더 속 tree.png 이미지를 불러옴.
+    float:right 때문에 이 이미지는 화면 오른쪽으로 붙고,
+    아래의 p태그 글씨들이 이미지의 왼쪽·아래로 자연스럽게 흘러 들어감
+  -->
+
+  <p>
+    Ex et adipisicing voluptate aliqua cupidatat nulla. Laboris est sint sit aliqua enim.
+    Aute Lorem eu sint aute sunt proident. Do culpa consectetur elit duis laboris reprehenderit incididunt nulla.
+    Irure exercitation tempor aliqua laboris cupidatat anim in non officia aliquip excepteur fugiat labore.
+  </p>
+  <!-- 
+    첫 번째 문단. 이미지를 피해 왼쪽에 글씨가 나옵니다.
+  -->
+
+  <p>
+    Lorem ipsum reprehenderit adipisicing exercitation enim velit veniam incididunt sit consectetur elit exercitation.
+    Commodo veniam sit quis nisi ea. Ipsum do aliqua nostrud laboris elit duis adipisicing id Lorem qui.
+    Labore dolor ipsum enim incididunt. Velit qui cillum sunt labore incididunt duis aute Lorem nulla et.
+    Sint commodo aute amet laboris ullamco exercitation Lorem dolore veniam ut reprehenderit incididunt.
+    Laborum nulla eiusmod cillum irure anim aute.
+  </p>
+  <!-- 두 번째 문단 -->
+
+  <p>
+    Excepteur voluptate ad irure ipsum duis. Deserunt cupidatat commodo proident eu mollit cillum commodo quis quis et ad.
+    Incididunt adipisicing enim laboris voluptate.
+  </p>
+  <!-- 세 번째 문단 -->
+
+</body>
+</html>
